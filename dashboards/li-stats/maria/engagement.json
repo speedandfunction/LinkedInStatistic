@@ -949,8 +949,8 @@
       "key": "in/liliia-volnitska-5314a821a",
       "name": "Liliia Volnitska",
       "profile_url": "https://www.linkedin.com/in/liliia-volnitska-5314a821a",
-      "headline": "Project Manager | Web Development | Learning & Growing in Tech",
-      "headline_seen_at": "2026-10-01T18:22:15Z",
+      "headline": "IT Project Manager | Software Delivery | Agile & Scrum | Project Delivery | Stakeholder Management",
+      "headline_seen_at": "2026-11-30T06:16:17Z",
       "first_seen_at": "2026-10-01T18:22:15Z",
       "icp": {
         "verdict": null,
@@ -3975,6 +3975,18 @@
       "backfill": true,
       "first_seen_at": "2026-11-09T04:51:27Z"
     },
+    "react:post:urn:li:activity:7523128392947548160:in/liliia-volnitska-5314a821a": {
+      "event_id": "react:post:urn:li:activity:7523128392947548160:in/liliia-volnitska-5314a821a",
+      "kind": "reaction",
+      "target_type": "post",
+      "target_urn": "urn:li:activity:7523128392947548160",
+      "target_url": "https://www.linkedin.com/feed/update/urn:li:activity:7523128392947548160/",
+      "person_key": "in/liliia-volnitska-5314a821a",
+      "occurred_at": null,
+      "attributed_week": "2026-11-23",
+      "backfill": false,
+      "first_seen_at": "2026-11-30T06:16:17Z"
+    },
     "react:post:urn:li:activity:7523128392947548160:in/lina-bokhonko": {
       "event_id": "react:post:urn:li:activity:7523128392947548160:in/lina-bokhonko",
       "kind": "reaction",
@@ -4127,8 +4139,8 @@
       "target_urn": "urn:li:activity:7523128392947548160",
       "target_url": "https://www.linkedin.com/feed/update/urn:li:activity:7523128392947548160/",
       "first_scanned_week": "2026-11-09",
-      "last_scanned_week": "2026-11-23",
-      "reactor_count": 10
+      "last_scanned_week": "2026-11-30",
+      "reactor_count": 11
     }
   }
 }
