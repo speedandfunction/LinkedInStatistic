@@ -573,6 +573,136 @@
         "https://www.linkedin.com/in/maria-umen-a58169a2",
         "https://www.linkedin.com/in/yazvinskaya"
       ]
+    },
+    "2026-12-07": {
+      "snapshot_at": "2026-12-07T06:18:04Z",
+      "metrics": {
+        "impressions": 311,
+        "members_reached": 203,
+        "reactions": 11,
+        "comments": 8,
+        "reposts": 0,
+        "saves": 0,
+        "sends": 0,
+        "profile_viewers": 3,
+        "followers_gained": 0,
+        "engagement_rate": 6.11
+      },
+      "demographics": {
+        "seniority": {
+          "Senior": 34.5,
+          "Entry": 24.6,
+          "Director": 9.9,
+          "CXO": 7.4,
+          "Manager": 6.4
+        },
+        "job_title": {
+          "Software Engineer": 13.8,
+          "Java Software Engineer": 3.4
+        },
+        "industry": {
+          "IT Services and IT Consulting": 25.6,
+          "Software Development": 20.2,
+          "Technology, Information and Internet": 7.9,
+          "Advertising Services": 5.9,
+          "Design Services": 3.9
+        },
+        "company_size": {
+          "51-200 employees": 19.2,
+          "10,001+ employees": 17.2,
+          "11-50 employees": 10.3,
+          "1001-5000 employees": 8.9,
+          "1-10 employees": 6.4
+        },
+        "location": {
+          "Kyiv Metropolitan Area": 25.1,
+          "Lviv": 3
+        },
+        "company": {
+          "Speed and Function": 11.3
+        }
+      },
+      "comments": [
+        {
+          "author_name": "",
+          "author_url": "https://www.linkedin.com/in/annakalinichenko",
+          "author_headline": "",
+          "comment_urn": "urn:li:comment:(activity:7523128392947548160,7523284936338882560)",
+          "text": "Anna Kalinichenko Verified Profile 1st\nAnna Kalinichenko\n• 1st\nHead of Enterprise Department\nна інтервʼю завжди питаю про той самий «не релевантний» досвід, який люди не пишуть в резюме.\nТам завжди є щось цікаве і насправді дуже релевантне, бо працювати потім з усією людиною повністю, а не з її резюме.\nShow translation\n2 reactions\n2\n1\n1",
+          "reactions": 0,
+          "replies_count": 0
+        },
+        {
+          "author_name": "",
+          "author_url": "https://www.linkedin.com/in/maria-umen-a58169a2",
+          "author_headline": "",
+          "comment_urn": "urn:li:comment:(activity:7523128392947548160,7523286358203965440)",
+          "text": "Maria Umen\nAuthor\nAI Design Explorer · Claude Code + Figma · Chronicler of life’s simple beauty\nAnna Kalinichenko «Працювати з усією людиною, а не з її резюме» — я тебе закидаю серцями у лічку прям зараз! Так і є, багіня! ❤️\nShow translation\n1 reaction\n1\n34 impressions\n34",
+          "reactions": 0,
+          "replies_count": 0
+        },
+        {
+          "author_name": "",
+          "author_url": "https://www.linkedin.com/in/%D1%85%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B0-%D1%87%D1%83%D0%BA%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0-453453359",
+          "author_headline": "",
+          "comment_urn": "urn:li:comment:(activity:7523128392947548160,7524461877561552896)",
+          "text": "Христина Чуканова  1st\nХристина Чуканова • 1st\n--\nКолись проходила практику вожатою у таборі в Алушті з не дуже далекоглядним колегою-студентом. Одного ранку він вів їх на маре, і за його зміни дитина дуже пробувала втопитися. Вважаю цей \"нерелевантний досвід\" розбору польотів з вожатим і всіма дітьми базою своєї стресостійкості, мікроменеджменту та звичайно - тривожності.\nЯкби треба було писати саме нерелевантний досвід - це були б найцікавіші резюме.\nShow translation\n1 reaction\n1\n1\n1",
+          "reactions": 0,
+          "replies_count": 0
+        },
+        {
+          "author_name": "",
+          "author_url": "https://www.linkedin.com/in/maria-umen-a58169a2",
+          "author_headline": "",
+          "comment_urn": "urn:li:comment:(activity:7523128392947548160,7524514630354747392)",
+          "text": "Maria Umen\nAuthor\nAI Design Explorer · Claude Code + Figma · Chronicler of life’s simple beauty\nХристина Чуканова Я це заберу в цитатник: «Якби треба було писати саме нерелевантний досвід — це були б найцікавіші резюме» 🤌 Золото! 😅\nShow translation\n17 impressions\n17",
+          "reactions": 0,
+          "replies_count": 0
+        },
+        {
+          "author_name": "",
+          "author_url": "https://www.linkedin.com/in/evgenia-usenok-8b4034b",
+          "author_headline": "",
+          "comment_urn": "urn:li:comment:(activity:7523128392947548160,7523316335859318784)",
+          "text": "Evgenia Usenok  1st\nEvgenia Usenok • 1st\nCommunicator at Reactive Post. Personal Stylist\nНерелевантний досвід, беру собі термін, бо раніше я все це називала \"дорогий Всесвіте, до чого ти мене готуєш?\"\nShow translation\n1 reaction\n1\n1\n1",
+          "reactions": 0,
+          "replies_count": 0
+        },
+        {
+          "author_name": "",
+          "author_url": "https://www.linkedin.com/in/maria-umen-a58169a2",
+          "author_headline": "",
+          "comment_urn": "urn:li:comment:(activity:7523128392947548160,7523329440299315201)",
+          "text": "Maria Umen\nAuthor\nAI Design Explorer · Claude Code + Figma · Chronicler of life’s simple beauty\nEvgenia Usenok А мені твій варіант прям падобаєця 🤪\nShow translation\n25 impressions\n25",
+          "reactions": 0,
+          "replies_count": 0
+        },
+        {
+          "author_name": "",
+          "author_url": "https://www.linkedin.com/in/yazvinskaya",
+          "author_headline": "",
+          "comment_urn": "urn:li:comment:(activity:7523128392947548160,7523276353157365761)",
+          "text": "Mila Yazvinska  1st\nMila Yazvinska • 1st\nMarketing & Impact Project Manager\nЯ працюю з молоддю і коли вони кажуть \"я не можу просто взяти і обрати спеціальність, це ж НА ВСЕ ЖИТТЯ\", дуже стримую істеричний сміх. Кар'єрні драбини прибрані, ліфти не працюють, на задньому плані грає музичка Супер Маріо, а ми стрибаємо вверх-вниз, збільшуємося і далі зменшуємося, періодично якісь черепахи нас атакують, а потім після биття головою в золоту скриньку відкривається новий скіл. І так до переможного кінця 🎮\nShow translation\n1 reaction\n1\n1\n1",
+          "reactions": 0,
+          "replies_count": 0
+        },
+        {
+          "author_name": "",
+          "author_url": "https://www.linkedin.com/in/maria-umen-a58169a2",
+          "author_headline": "",
+          "comment_urn": "urn:li:comment:(activity:7523128392947548160,7523286879388205057)",
+          "text": "Maria Umen\nAuthor\nAI Design Explorer · Claude Code + Figma · Chronicler of life’s simple beauty\nMila Yazvinska Ооооооо, так 🙌\n14 impressions\n14",
+          "reactions": 0,
+          "replies_count": 0
+        }
+      ],
+      "commenters": [
+        "https://www.linkedin.com/in/%D1%85%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B0-%D1%87%D1%83%D0%BA%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0-453453359",
+        "https://www.linkedin.com/in/annakalinichenko",
+        "https://www.linkedin.com/in/evgenia-usenok-8b4034b",
+        "https://www.linkedin.com/in/maria-umen-a58169a2",
+        "https://www.linkedin.com/in/yazvinskaya"
+      ]
     }
   }
 }
